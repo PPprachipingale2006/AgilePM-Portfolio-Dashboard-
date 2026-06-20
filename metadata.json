@@ -1,0 +1,6 @@
+{
+  "name": "AgilePM Dashboard",
+  "description": "An interactive Project Management and Portfolio Dashboard demonstrating Agile/Scrum execution, data analytics, risks, gantt sheets, and SQL reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
